@@ -169,6 +169,8 @@ dtb_node = [
 ]
 
 [payload]
+entry_probe_reset_delay = 6
+entry_probe_reset_after = "_arm_vm_init"
 volume = "LIUQINESP"
 size_mib = 160
 timeout = 1
