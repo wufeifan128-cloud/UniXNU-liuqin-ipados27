@@ -169,6 +169,9 @@ dtb_node = [
 ]
 
 [payload]
+entry_probe_reset_delay = 6
+entry_probe_reset_after = "_thread_init"
+entry_probe_reset_in = "_kernel_bootstrap"
 volume = "LIUQINESP"
 size_mib = 160
 timeout = 1
